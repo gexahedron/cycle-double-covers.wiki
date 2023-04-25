@@ -1,5 +1,7 @@
 Here’s the solution for Petersen graph:
 
+![10g1_o6c4c](/images/full_scheme.png)
+
 # TODO
 
 Oriented 6-cycle 4-cover for Petersen graph (matching is shown in dotted edges) (image is created in Geogebra)
