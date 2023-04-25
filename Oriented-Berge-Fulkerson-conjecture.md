@@ -2,16 +2,14 @@ Here’s the solution for Petersen graph:
 
 ![](https://github.com/gexahedron/cycle-double-covers/blob/master/images/petersen_o6c4c.jpg)
 
-# TODO
-
-Oriented 6-cycle 4-cover for Petersen graph (matching is shown in dotted edges) (image is created in Geogebra)
-
-Up to isomorphisms, there’s only 1 solution for Petersen graph.
+Matchings are visualised with dotted edges. Up to isomorphism, there’s only 1 solution for Petersen graph.
 
 There are 2 types of vertices:
+- blue (we’ll call them oriented) - each pair of edges, that goes through this vertex in every cycle, is oriented in the same direction
+- black (we’ll call them non-oriented) - same pairs are oriented differently in different cycles
 
-blue — (we’ll call them oriented) — each pair of edges, that goes through this vertex in every cycle, is oriented in the same direction
-black — (we’ll call them non-oriented)  — same pairs are oriented differently in different cycles
+# TODO
+
 Here’s the solution for one of Blanuša snarks (todo: probably it’s the first Blanuša snark)
 
 Black and violet edges are rich. Every edge is covered 4 times, and now we take a look at the neighboring edges. If we have 4 different possibilities, then the edge is rich.
