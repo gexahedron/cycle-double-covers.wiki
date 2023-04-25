@@ -1,6 +1,6 @@
 Here’s the solution for Petersen graph:
 
-![10g1_o6c4c](/images/full_scheme.png)
+![](https://github.com/gexahedron/cycle-double-covers/blob/master/images/full_scheme.png)
 
 # TODO
 
